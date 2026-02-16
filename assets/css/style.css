@@ -11,7 +11,7 @@ body{
     overflow-x: hidden; /* evita barra lateral por elementos passando da tela */
 }
 
-.content{
+.content {
     display: grid;
     grid-template-columns: 280px 1fr; /* sidebar + conteúdo */
     gap: 20px;
@@ -22,12 +22,12 @@ body{
 
 /* MOBILE: sidebar vira topo */
     @media (max-width: 900px){
-    .content{
-        grid-template-columns: 1fr; /* 1 coluna */
-    }
-    .sidebar{
-        order: -1;           /* sidebar sobe */
-    }
+        .content{
+            grid-template-columns: 1fr; /* 1 coluna */
+        }
+        .sidebar{
+            order: -1;           /* sidebar sobe */
+        }
 }
 
 .topbar{
@@ -55,7 +55,7 @@ body{
         }
 }
 
-.table-wrap{
+.table-wrap {
     overflow-x: auto;     /* rola para o lado no celular */
     border-radius: 14px;
     border: 1px solid #e7e7e7;
