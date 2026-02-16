@@ -1,0 +1,279 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+ul { list-style: none; padding-left: 5px; }
+a { color:blue; text-decoration: none;}
+
+.bar {
+    background-color: #f9f9fb;
+    padding:15px;
+    border-top: solid 1px #cdcdcd;
+    border-bottom: solid 1px #cdcdcd;
+}
+
+.content {
+    max-width: 1440px;
+    margin: auto;
+    grid-gap: 3rem;
+    display: grid;
+    gap: 3rem;
+    grid-template-areas: "sidebar main anchors";
+    grid-template-columns: minmax(0,15rem) minmax(0,2.5fr) minmax(0,15rem);
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+.footer {
+    min-height: 100px;
+    border-top: solid 1px #cdcdcd;
+}
+
+.anchors {
+    border-left: solid 1px #cdcdcd;
+    padding-left: 15px;
+}
+
+.sidebar {
+    border-right: solid 1px #cdcdcd;
+}
+
+figure {
+    text-align: center;
+}
+
+.card{
+    display: flex;
+    flex-direction: column; /* imagem em cima */
+}
+
+.cover{
+    width: 90%;
+    height: 500px;         /* ajuste */
+    object-fit: cover;     /* corta bonito sem distorcer */
+    display: block;        /* remove “gap” estranho de img */
+    align-content: center; /* centraliza verticalmente */
+}
+
+.tablePerson {
+    width: 75%;    
+    text-align: left; 
+    margin: 0 auto;
+    border: solid 1px #878787;
+    -webkit-box-shadow: 10px 12px 6px 5px rgba(0,0,0,0.2); 
+    box-shadow: 10px 12px 6px 5px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.tablePerson th {
+    background-color: #ff1717;
+    color: white;
+}
+.tablePerson tfoot td {
+    background-color: #f3f3f3;
+    text-align: center;
+}
+
+.tablePerson tbody tr:hover {
+    background-color: #f2f2f2;
+}
+
+.tableTemp {
+    width: 85%;    
+    text-align: center; 
+    margin: 0 auto;
+    border: solid 2px #878787;
+    -webkit-box-shadow: 8px 10px 4px 5px rgba(0,0,0,0.2); 
+    box-shadow: 8px 10px 4px 5px rgba(0,0,0,0.2);
+    cursor: pointer;
+}
+
+.tableTemp th {
+    background-color: #ce1a1a;
+    color: white;
+}
+
+.tableTemp thead th{
+    color: #ff1717;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 14px 16px;
+    background: #f6f7f9;       /* corzinha leve no header */
+    border-bottom: 1px solid #e7e7e7;
+    top: 0;                    /* funciona bem se a tabela estiver numa área com scroll */
+}
+
+
+.tableTemp tbody tr:hover {
+    background-color: #ffe0e0;
+}
+
+.tableTemp tbody tr:nth-child(even){ /* Efeito Zebra */
+    background: #fff2f2;
+}
+
+details {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    border: solid 1px #cdcdcd;
+    padding: 10px;
+    cursor: grab;
+}
+
+mark {
+    background-color: #fff6a2;
+    padding: 0.2em;
+}   
+
+.cardfinal {
+    display: flex;
+    margin-top: 2rem;
+    border: solid 2px #adadad;
+}
+
+.footer-container {
+    display: flex;                  /* Ativa o Flexbox para alinhar os blocos lado a lado */
+    justify-content: space-between;/* Espaço igual entre os blocos */
+    align-items: flex-start;        /* Alinha os blocos ao topo */
+    max-width: 1000px;             
+    margin: 0 auto;                 /* Centraliza horizontalmente */
+    padding: 0 20px;                /* Espaço interno nas laterais */
+}
+
+.footer {
+    background-color: #e9e9e9;
+    padding: 20px 0;
+}
+
+.footer-container h4 {
+    margin-bottom: 10px;            
+    font-size: 16px;                
+    color: #333;                  
+}
+
+.footer-container ul {
+    list-style: none;               /* Remove os pontinhos da lista */
+    padding: 0;                     /* Remove o espaçamento interno */
+    margin: 0;                      /* Remove o espaçamento externo */
+}
+
+.footer-container ul li a {
+    text-decoration: none;          /* Remove o sublinhado dos links */
+    color: #3e3e3e;                  /* Cor dos links (cinza médio) */
+    transition: color 0.3s;         /* Suaviza a mudança de cor ao passar o mouse */
+}
+
+.footer-container ul li a:hover {
+    color: #000;                    
+}
+
+.menu {
+    display: flex;
+    flex-direction: column; /* empilha verticalmente */
+    gap: 20px;
+    padding: 10px 0;
+    margin: 0 auto;
+    position: relative;
+    }
+
+.myself {
+    align-items: center;
+    margin-top: 50px;
+    }
+
+/* Container da barra de pesquisa (envolve input + botão) */
+.search{
+    display: flex;           /* coloca input e botão lado a lado */
+    gap: 10px;               /* espaço entre input e botão */
+    align-items: center;     /* alinha verticalmente no centro */
+    padding: 10px;           /* “respiro” interno da caixa */
+    border: 1px solid #e7e7e7; /* borda fininha ao redor */
+    border-radius: 14px;     /* cantos arredondados */
+    background: #fff;        /* fundo branco */
+    max-width: 520px;        /* limita a largura máxima */
+    width: 100%;             /* ocupa a largura disponível até o max-width */
+}
+
+/* Input (campo de digitar) dentro da barra */
+.search input{
+    flex: 1;                 /* o input cresce e ocupa o espaço sobrando */
+    border: 0;               /* remove a borda padrão (pra não ficar borda dupla) */
+    outline: none;           /* remove contorno padrão do navegador ao focar */
+    font-size: 14px;         /* tamanho da fonte do texto digitado */
+    padding: 8px 6px;        /* espaço interno do input (conforto ao digitar) */
+    background: transparent; /* usa o fundo do container */
+}
+
+/* Botão da busca */
+.search button{
+    border: 0;               /* remove borda padrão */
+    padding: 10px 14px;      /* tamanho do botão (altura e largura) */
+    border-radius: 12px;     /* cantos arredondados do botão */
+    cursor: pointer;         /* “mãozinha” no hover */
+}
+
+/* Efeito quando o usuário clica no input (acessível e bonito) */
+.search:focus-within {
+    border-color: #007bff;   /* cor da borda quando o input está em foco */
+}
+
+.topbar{
+    display: flex;              /* coloca logo e search na mesma linha */
+    align-items: center;        /* alinha verticalmente no centro */
+    gap: 16px;                  /* espaço entre logo e search */
+    padding: 12px 16px;
+}
+
+/* Logo */
+.logo{
+    width: 120px;               /* ajuste do tamanho */
+    height: auto;
+    display: block;
+}
+
+/* Faz a busca ocupar o restante do espaço */
+.search{
+    flex: 1;                    /* a barra cresce e ocupa o espaço sobrando */
+    max-width: 600px;           /* opcional: limita largura */
+    margin-left: 250px;
+}
+
+.credit{
+    margin-left: auto;             /* garante que vai pra direita */
+    text-align: right;             /* texto alinhado à direita */
+    display: block;                /* permite o text-align funcionar bem */
+    font-size: 13px;               /* tamanho da fonte */
+    color: #555;                   /* cor do texto (cinza médio) */
+    margin-right: 20px;            /* espaço da direita */
+}
+
+.fita {
+    height: 22px; /* fininha (18–28px) */
+    
+    background-image: url(".assets/img/fita.png");
+    background-repeat: repeat-x;
+    background-position: center;
+
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+
+    margin: 0;
+}
+body {
+  /* base escura + vinheta */
+    background:
+        radial-gradient(1200px 600px at 20% 10%, rgb(255, 255, 255), transparent 80%),
+        radial-gradient(900px 500px at 80% 20%, rgb(255, 255, 255), transparent 80%),
+        radial-gradient(1200px 800px at 50% 60%, rgb(255, 255, 255), transparent 80%),
+
+        /* cor base */
+        linear-gradient(180deg, #7f7f7f, #7f7f7f);
+
+    background-attachment: fixed; /* fica “parado” ao rolar (efeito premium) */
+}
