@@ -13,7 +13,6 @@ Este projeto foi desenvolvido como desafio final do curso de HTML com o objetivo
 
 - Praticar estruturação semântica
 - Criar um layout moderno inspirado na Wikipédia
-- Trabalhar responsividade básica
 - Publicar um site real usando GitHub Pages
 
 O site apresenta informações completas sobre a série Dexter:
@@ -24,8 +23,7 @@ temporadas, personagens, prêmios, curiosidades e muito mais.
 ## 🧠 O que foi praticado
 
 - Estrutura semântica HTML5  
-- Flexbox e organização de layout  
-- Tabelas responsivas  
+- Flexbox e organização de layout    
 - Sidebar fixa com navegação por âncoras  
 - Accordion para temporadas  
 - Publicação com Git e GitHub Pages  
